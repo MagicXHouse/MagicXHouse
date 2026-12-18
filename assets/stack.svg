@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="521" height="32" viewBox="0 0 521 32" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" font-weight="bold">
+<title>C++ · TypeScript · Vulkan · DirectX 12 · WebGL</title>
+<g transform="translate(0 0)"><rect width="70" height="32" rx="6" fill="#13263c"/><circle cx="13" cy="16" r="4" fill="#72e5cc"/><text x="42" y="21" fill="#f5f8fb">C++</text></g>
+<g transform="translate(77 0)"><rect width="119" height="32" rx="6" fill="#13263c"/><circle cx="13" cy="16" r="4" fill="#7ac3ff"/><text x="66.5" y="21" fill="#f5f8fb">TypeScript</text></g>
+<g transform="translate(203 0)"><rect width="92" height="32" rx="6" fill="#13263c"/><circle cx="13" cy="16" r="4" fill="#ff9485"/><text x="53" y="21" fill="#f5f8fb">Vulkan</text></g>
+<g transform="translate(302 0)"><rect width="118" height="32" rx="6" fill="#13263c"/><circle cx="13" cy="16" r="4" fill="#ffd4a1"/><text x="66" y="21" fill="#f5f8fb">DirectX 12</text></g>
+<g transform="translate(427 0)"><rect width="94" height="32" rx="6" fill="#13263c"/><circle cx="13" cy="16" r="4" fill="#ceb3ff"/><text x="54" y="21" fill="#f5f8fb">WebGL</text></g>
+</svg>
